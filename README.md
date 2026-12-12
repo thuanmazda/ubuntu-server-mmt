@@ -13,5 +13,18 @@ Tài liệu hướng dẫn (agent guides) triển khai các dịch vụ mạng/y
 
 ## Ghi chú
 
-- Ổ đĩa ảo (`.vmdk`), RAM snapshot (`.vmem`), log... (~24 GB) **không** đưa lên repo vì vượt giới hạn GitHub.
+- Thư mục `vm-backup/` chứa ổ đĩa ảo (`.vmdk`), snapshot (`.vmsn`) và `.nvram` đã nén gzip và chia nhỏ ≤90 MB/phần (`<tên>.gz.partNNN`) để vượt giới hạn 100 MB/file của GitHub.
+- RAM snapshot (`.vmem`, 8 GB) và log **không** được upload.
 - Công cụ điều khiển VMware qua MCP: https://github.com/ZacharyZcR/vmware-mcp (không bao gồm trong repo này).
+
+## Khôi phục máy ảo
+
+Trên Linux/Git Bash (nối các phần rồi giải nén):
+
+
+```bash
+cat "vm-backup/Ubuntu server 26.04-s001.vmdk.gz.part"* | gunzip > "Ubuntu server 26.04/Ubuntu server 26.04-s001.vmdk"
+```
+
+Lặp lại cho từng tên file trong `vm-backup/`, đặt kết quả cùng thư mục với file `.vmx`.
+
