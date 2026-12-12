@@ -1,0 +1,10 @@
+vmware-mcp/
+*.vmdk
+*.vmem
+*.vmsn
+*.vmss
+*.nvram
+*.log
+*.lck/
+*.iso
+.venv/

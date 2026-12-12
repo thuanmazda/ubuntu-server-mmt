@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 8e c7 7b c6 cd fd 36-a5 b2 fb c8 0a 35 e7 7c</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">Ubuntu server 26.04.vmx</vmxPathName></VM></Foundry>
